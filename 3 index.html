@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apex Creative Web</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #f4f6f9;
+    scroll-behavior: smooth;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* Header */
+header {
+    background: #111827;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Navigation */
+nav {
+    background: #1f2937;
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    margin: 0 20px;
+    transition: color 0.3s;
+}
+
+nav a:hover { color: #2563eb; }
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #2563eb, #1e40af);
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero h2 { font-size: 2.5rem; margin-bottom: 20px; }
+.hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 30px; }
+
+/* Button */
+.button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.button:hover {
+    background: #1e40af;
+    transform: translateY(-3px);
+}
+
+/* Sections */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+section h2 { font-size: 2rem; margin-bottom: 40px; }
+
+/* Cards */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer {
+    background: #111827;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Apex Creative Web</h1>
+<p>Professional Websites Built for Your Business</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#demos">Demos</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>We Build Modern Websites That Convert</h2>
+<p>Custom-built websites designed to grow your business online. Affordable, professional, and ready to launch.</p>
+<a href="#contact" class="button">Get Your Website</a>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="card-container">
+<div class="card">
+<h3>Business Websites</h3>
+<p>Clean, professional websites for small and medium businesses.</p>
+</div>
+
+<div class="card">
+<h3>E-Commerce Stores</h3>
+<p>Online stores with payment integration and product management.</p>
+</div>
+
+<div class="card">
+<h3>Landing Pages</h3>
+<p>High-converting landing pages for ads and marketing campaigns.</p>
+</div>
+</div>
+</section>
+
+<section id="pricing">
+<h2>Pricing</h2>
+<h3>$100 Per Website</h3>
+<p>One flat price for a full, professional website. No hidden fees, just a website ready to grow your business.</p>
+<a href="#contact" class="button">Request Your Website</a>
+</section>
+
+<section id="demos">
+<h2>Website Demo Examples</h2>
+<div class="card-container">
+
+<div class="card">
+<h3>Cafe Website Demo</h3>
+<p>Modern café website with menu and booking system.</p>
+<a href="cafe-demo.html" class="button">View Demo</a>
+</div>
+
+<div class="card">
+<h3>Fitness Trainer Demo</h3>
+<p>Personal trainer website with programs and testimonials.</p>
+<a href="fitness-demo.html" class="button">View Demo</a>
+</div>
+
+<div class="card">
+<h3>Real Estate Demo</h3>
+<p>Property listing website with image galleries and contact forms.</p>
+<a href="realestate-demo.html" class="button">View Demo</a>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: <a href="mailto:apexcreativewebnz@gmail.com">apexcreativewebnz@gmail.com</a></p>
+<p>Phone: <a href="tel:+64226208830">022 620 8830</a></p>
+<a href="mailto:apexcreativewebnz@gmail.com" class="button">Send Email</a>
+</section>
+
+<footer>
+<p>© 2026 Apex Creative Web | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
